@@ -15,6 +15,7 @@ export default function Footer() {
           {[
             { label: "GitHub", href: "https://github.com/Mani4297" },
             { label: "LinkedIn", href: "https://linkedin.com/in/karibandi-manikanta-124859395" },
+            { label: "Portfolio", href: "https://manikantadev.vercel.app/" },
             { label: "Email", href: "mailto:karibandimanikanta@gmail.com" },
           ].map((l) => (
             <a
@@ -22,16 +23,7 @@ export default function Footer() {
               href={l.href}
               target="_blank"
               rel="noreferrer"
-              style={{
-                fontFamily: "'Rajdhani',sans-serif",
-                fontWeight: 600,
-                fontSize: "0.72rem",
-                letterSpacing: "0.12em",
-                textTransform: "uppercase",
-                color: "rgba(255,255,255,0.25)",
-                textDecoration: "none",
-                transition: "color 0.2s",
-              }}
+              style={{ fontFamily: "'Rajdhani',sans-serif", fontWeight: 600, fontSize: "0.72rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(255,255,255,0.25)", textDecoration: "none", transition: "color 0.2s" }}
               onMouseEnter={(e) => (e.target.style.color = "var(--red)")}
               onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.25)")}
             >

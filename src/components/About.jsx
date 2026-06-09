@@ -16,64 +16,28 @@ export default function About() {
           transition={{ duration: 0.7 }}
         >
           <div className="flex items-center gap-3 mb-4">
-            <span
-              style={{
-                fontFamily: "'JetBrains Mono',monospace",
-                fontSize: "0.7rem",
-                color: "var(--red)",
-                letterSpacing: "0.2em",
-                textTransform: "uppercase",
-              }}
-            >
-              01 /
-            </span>
-            <span
-              style={{
-                fontFamily: "'JetBrains Mono',monospace",
-                fontSize: "0.7rem",
-                color: "rgba(255,255,255,0.3)",
-                letterSpacing: "0.15em",
-                textTransform: "uppercase",
-              }}
-            >
-              About Me
-            </span>
+            <span style={{ fontFamily: "'JetBrains Mono',monospace", fontSize: "0.7rem", color: "var(--red)", letterSpacing: "0.2em", textTransform: "uppercase" }}>01 /</span>
+            <span style={{ fontFamily: "'JetBrains Mono',monospace", fontSize: "0.7rem", color: "rgba(255,255,255,0.3)", letterSpacing: "0.15em", textTransform: "uppercase" }}>About Me</span>
           </div>
 
-          <h2 className="section-heading text-white mb-2">
-            Building the
-          </h2>
-          <h2 className="section-heading shimmer-text mb-6">
-            Future with Code
-          </h2>
+          <h2 className="section-heading text-white mb-2">Building the</h2>
+          <h2 className="section-heading shimmer-text mb-6">Future with Code</h2>
           <hr className="hr-red mb-8" />
 
-          <div
-            style={{
-              fontFamily: "'DM Sans',sans-serif",
-              fontSize: "1rem",
-              lineHeight: 1.8,
-              color: "rgba(255,255,255,0.55)",
-            }}
-            className="space-y-4"
-          >
+          <div style={{ fontFamily: "'DM Sans',sans-serif", fontSize: "1rem", lineHeight: 1.8, color: "rgba(255,255,255,0.55)" }} className="space-y-4">
             <p>
-              I'm <strong className="text-white">Karibandi Manikanta</strong>, a B.Tech IT graduate from ANITS, Visakhapatnam
-              (2026), specialising in Python Full Stack Development and Generative AI.
+              I'm <strong className="text-white">Karibandi Manikanta</strong>, a final-year B.Tech IT student at ANITS, Visakhapatnam (Andhra University, graduating 2026), specialising in Python Full Stack Development and Generative AI.
             </p>
             <p>
-              My journey began with a Diploma in Computer Engineering, progressed through industry
-              certifications in networking (CCNA), cybersecurity, and machine learning, and culminated
-              in building production-grade projects that blend backend engineering with intelligent AI tooling.
+              My journey began with a <strong className="text-white">Diploma in Computer Engineering (2020–2022)</strong>, progressed into B.Tech via lateral entry (2023), and through industry certifications in networking (CCNA), cybersecurity, and machine learning — culminating in building production-grade projects that blend backend engineering with AI tooling.
             </p>
             <p>
-              I'm currently enrolled in NxtWave's CCBP 4.0 Python Full Stack + Generative AI program
-              and actively targeting roles in software development, AI, and data-driven product companies.
+              I'm currently enrolled in <strong className="text-white">NxtWave's CCBP 4.0 Python Full Stack + Generative AI program (2025–2026)</strong> and actively targeting roles in software development, AI, and data-driven product companies.
             </p>
           </div>
 
           <div className="mt-8 flex flex-wrap gap-2">
-            {["B.Tech IT · 2026", "CCNA Certified", "Python Developer", "GenAI Enthusiast", "Open to Remote"].map((t) => (
+            {["B.Tech IT · 2026", "Diploma CSE · 2022", "CCNA Certified", "Python Developer", "GenAI Enthusiast", "Open to Remote"].map((t) => (
               <span key={t} className="tag">{t}</span>
             ))}
           </div>
@@ -104,26 +68,10 @@ export default function About() {
               style={{ borderRadius: "4px" }}
             >
               <div className="text-2xl mb-2">{c.icon}</div>
-              <p
-                style={{
-                  fontFamily: "'Rajdhani',sans-serif",
-                  fontWeight: 700,
-                  fontSize: "0.9rem",
-                  letterSpacing: "0.06em",
-                  textTransform: "uppercase",
-                }}
-                className="text-white group-hover:text-[var(--red)] transition-colors mb-1"
-              >
+              <p style={{ fontFamily: "'Rajdhani',sans-serif", fontWeight: 700, fontSize: "0.9rem", letterSpacing: "0.06em", textTransform: "uppercase" }} className="text-white group-hover:text-[var(--red)] transition-colors mb-1">
                 {c.title}
               </p>
-              <p
-                style={{
-                  fontFamily: "'DM Sans',sans-serif",
-                  fontSize: "0.78rem",
-                  color: "rgba(255,255,255,0.35)",
-                  lineHeight: 1.5,
-                }}
-              >
+              <p style={{ fontFamily: "'DM Sans',sans-serif", fontSize: "0.78rem", color: "rgba(255,255,255,0.35)", lineHeight: 1.5 }}>
                 {c.desc}
               </p>
             </motion.div>

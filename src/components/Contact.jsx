@@ -9,7 +9,6 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // In real usage, wire to Formspree / EmailJS
     const subject = encodeURIComponent(`Portfolio Inquiry from ${form.name}`);
     const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`);
     window.location.href = `mailto:karibandimanikanta@gmail.com?subject=${subject}&body=${body}`;
@@ -43,33 +42,18 @@ export default function Contact() {
               { label: "Email", val: "karibandimanikanta@gmail.com", href: "mailto:karibandimanikanta@gmail.com" },
               { label: "LinkedIn", val: "karibandi-manikanta-124859395", href: "https://linkedin.com/in/karibandi-manikanta-124859395" },
               { label: "GitHub", val: "Mani4297", href: "https://github.com/Mani4297" },
-              { label: "Portfolio", val: "portfolio-three-nu-70.vercel.app", href: "https://portfolio-three-nu-70.vercel.app" },
+              { label: "Portfolio", val: "manikantadev.vercel.app", href: "https://manikantadev.vercel.app/" },
               { label: "LeetCode", val: "Manikanta123411", href: "https://leetcode.com/u/Manikanta123411/" },
             ].map((item) => (
               <div key={item.label} className="flex items-center gap-4 group">
-                <span
-                  style={{
-                    fontFamily: "'JetBrains Mono',monospace",
-                    fontSize: "0.65rem",
-                    color: "var(--red)",
-                    letterSpacing: "0.12em",
-                    textTransform: "uppercase",
-                    minWidth: "70px",
-                  }}
-                >
+                <span style={{ fontFamily: "'JetBrains Mono',monospace", fontSize: "0.65rem", color: "var(--red)", letterSpacing: "0.12em", textTransform: "uppercase", minWidth: "70px" }}>
                   {item.label}
                 </span>
                 <a
                   href={item.href}
                   target="_blank"
                   rel="noreferrer"
-                  style={{
-                    fontFamily: "'DM Sans',sans-serif",
-                    fontSize: "0.85rem",
-                    color: "rgba(255,255,255,0.5)",
-                    textDecoration: "none",
-                    transition: "color 0.2s",
-                  }}
+                  style={{ fontFamily: "'DM Sans',sans-serif", fontSize: "0.85rem", color: "rgba(255,255,255,0.5)", textDecoration: "none", transition: "color 0.2s" }}
                   onMouseEnter={(e) => (e.target.style.color = "white")}
                   onMouseLeave={(e) => (e.target.style.color = "rgba(255,255,255,0.5)")}
                 >
@@ -105,18 +89,7 @@ export default function Contact() {
                   placeholder={placeholder}
                   value={form[field]}
                   onChange={(e) => setForm({ ...form, [field]: e.target.value })}
-                  style={{
-                    width: "100%",
-                    background: "rgba(255,255,255,0.03)",
-                    border: "1px solid rgba(255,255,255,0.08)",
-                    color: "white",
-                    fontFamily: "'DM Sans',sans-serif",
-                    fontSize: "0.9rem",
-                    padding: "0.75rem 1rem",
-                    outline: "none",
-                    borderRadius: "2px",
-                    transition: "border-color 0.2s",
-                  }}
+                  style={{ width: "100%", background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.08)", color: "white", fontFamily: "'DM Sans',sans-serif", fontSize: "0.9rem", padding: "0.75rem 1rem", outline: "none", borderRadius: "2px", transition: "border-color 0.2s" }}
                   onFocus={(e) => (e.target.style.borderColor = "var(--red)")}
                   onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.08)")}
                 />
@@ -133,19 +106,7 @@ export default function Contact() {
                 placeholder="I'd like to discuss a role / project..."
                 value={form.message}
                 onChange={(e) => setForm({ ...form, message: e.target.value })}
-                style={{
-                  width: "100%",
-                  background: "rgba(255,255,255,0.03)",
-                  border: "1px solid rgba(255,255,255,0.08)",
-                  color: "white",
-                  fontFamily: "'DM Sans',sans-serif",
-                  fontSize: "0.9rem",
-                  padding: "0.75rem 1rem",
-                  outline: "none",
-                  resize: "vertical",
-                  borderRadius: "2px",
-                  transition: "border-color 0.2s",
-                }}
+                style={{ width: "100%", background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.08)", color: "white", fontFamily: "'DM Sans',sans-serif", fontSize: "0.9rem", padding: "0.75rem 1rem", outline: "none", resize: "vertical", borderRadius: "2px", transition: "border-color 0.2s" }}
                 onFocus={(e) => (e.target.style.borderColor = "var(--red)")}
                 onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.08)")}
               />
